@@ -12,7 +12,7 @@ La première partie de ce travail a consisté à élaborer un modèle XML avec l
 * expurger les spécificités liées à des profils existants comme dans certains catalogues de métadonnées (GéoBretagne, CIGAL, …) ;
 * suivre les recommandations du document mis en ligne sur le site du CNIG intitulé «140707_consignes_saisie_metadonnees_documents_urbanisme.pdf» ;
 * suivre les recommandations du document mis en ligne sur le site du CNIG intitulé «Guide-de-saisie-des-éléments-de-métadonnées-INSPIRE-v1.1.1e.pdf» ;
-* être conforme au guide «INSPIRE Metadata Implementing Rules: Technical Guidelines based on EN ISO 19115 and EN ISO 19119 » version révisée le 2013-10-29 .
+* être conforme au guide «INSPIRE Metadata Implementing Rules: Technical Guidelines based on EN ISO 19115 and EN ISO 19119 » version révisée le 2013-10-29.
 
 
 La seconde partie de ce travail s'est attachée à tester la conformité du modèle constitué en le soumettant à deux validateurs :
@@ -49,7 +49,7 @@ Les éléments différents sont  :
 * la catégorie thématique correspondant à « Cadastre / Aménagement » est étiquetée « utilisation des sols »mais est bien traduite dans le fichier XML d'export ;
 * la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
 * la section « CI_OnlineRessource » corporte des champs supplémentaires d'information comme « le protocole, une description, ... » ;
-
+* 
 > la section « specification » ne comporte pas le contenu de la cellule saisie dans le fichier XLS .
 
 
@@ -65,8 +65,7 @@ Les éléments différents sont  :
 
 * la section « MD_SecurityConstraints » n'est pas ajoutée comme dans le guide inspire ;
 * la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
-*
-
+* 
 >la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » 
 
 

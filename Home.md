@@ -1,6 +1,4 @@
-#Bienvenue sur le wiki du projet
-
-##Avertissement
+#Avertissement
 
 
 Ce document est un document de travail pour le groupe « GT DDU du CNIG » mais concerne également le « GT Métadonnées INSPIRE ».
@@ -67,8 +65,9 @@ Les éléments différents sont  :
 
 * la section « MD_SecurityConstraints » n'est pas ajoutée comme dans le guide inspire ;
 * la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
+*
 
-> la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » 
+>la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » 
 
 
 

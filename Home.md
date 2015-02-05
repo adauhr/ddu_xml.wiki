@@ -51,7 +51,7 @@ Les éléments différents sont  :
 * la catégorie thématique correspondant à « Cadastre / Aménagement » est étiquetée « utilisation des sols »mais est bien traduite dans le fichier XML d'export ;
 * la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
 * la section « CI_OnlineRessource » corporte des champs supplémentaires d'information comme « le protocole, une description, ... » ;
-* la section « specification » ne comporte pas le contenu de la cellule saisie dans le fichier XLS .
+>* la section « specification » ne comporte pas le contenu de la cellule saisie dans le fichier XLS .
 
 
 

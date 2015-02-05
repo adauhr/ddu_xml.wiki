@@ -62,10 +62,13 @@ Les éléments différents sont  :
 Les éléments différents sont  :
 * la section « Partie responsable  comporte des champs supplémentaires comme l'adresse le code postal, le pays la ville. Si on ne les renseigne pas, les  champs  apparaissent dans le code XML et sont fixés à une chaine vide sauf le code postal (« 00000 ») et le pays (« France ») ; 
 * la section « referenceSystemInfo » ne suit pas la recommandation nationale pour son identification ;
-* la section « date » ne permet pas de saisir une seule date, en l'occurence la date de révision. Le « plugin » oblige de saisir plusieurs dates (création, publication, révision) ;
+* 
+>la section « date » ne permet pas de saisir une seule date, en l'occurence la date de révision. Le « plugin » oblige de saisir plusieurs dates (création, publication, révision) ;
+
 * la section « MD_SecurityConstraints » n'est pas ajoutée comme dans le guide inspire ;
 * la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
-* la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » 
+
+> la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » 
 
 
 

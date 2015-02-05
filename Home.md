@@ -66,6 +66,7 @@ Les éléments différents sont  :
 * la section « MD_SecurityConstraints » n'est pas ajoutée comme dans le guide inspire ;
 * la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
 * 
+
 >la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » 
 
 

@@ -11,10 +11,10 @@ Ce document présente une première proposition (à valider) de l'application de
 
 La première partie de ce travail a consisté à élaborer un modèle XML avec les principes suivants :
 
-expurger les spécificités liées à des profils existants comme dans certains catalogues de métadonnées (GéoBretagne, CIGAL, …) ;
-suivre les recommandations du document mis en ligne sur le site du CNIG intitulé «140707_consignes_saisie_metadonnees_documents_urbanisme.pdf» ;
-suivre les recommandations du document mis en ligne sur le site du CNIG intitulé «Guide-de-saisie-des-éléments-de-métadonnées-INSPIRE-v1.1.1e.pdf» ;
-être conforme au guide «INSPIRE Metadata Implementing Rules: Technical Guidelines based on EN ISO 19115 and EN ISO 19119 » version révisée le 2013-10-29 .
+* expurger les spécificités liées à des profils existants comme dans certains catalogues de métadonnées (GéoBretagne, CIGAL, …) ;
+* suivre les recommandations du document mis en ligne sur le site du CNIG intitulé «140707_consignes_saisie_metadonnees_documents_urbanisme.pdf» ;
+* suivre les recommandations du document mis en ligne sur le site du CNIG intitulé «Guide-de-saisie-des-éléments-de-métadonnées-INSPIRE-v1.1.1e.pdf» ;
+* être conforme au guide «INSPIRE Metadata Implementing Rules: Technical Guidelines based on EN ISO 19115 and EN ISO 19119 » version révisée le 2013-10-29 .
 
 
 La seconde partie de ce travail s'est attachée à tester la conformité du modèle constitué en le soumettant à deux validateurs :

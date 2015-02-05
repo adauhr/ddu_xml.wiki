@@ -68,7 +68,7 @@ Les éléments différents sont  :
 
 
 
-l'Editeur INSPIRE 
+###L'éditeur INSPIRE 
 
 Les éléments de différence sont  :
 * la section « referenceSystemInfo » n'est pas décrite dans le fichier XML car il n'existe pas de moyen de le saisir dans l'interface web ;

@@ -79,6 +79,5 @@ Les éléments de différence sont  :
  - la section « MD_SecurityConstraints » n'est pas ajoutée  comme dans le guide inspire.
 
 
-
-    <h2>Au final, les deux outils « XLS du Géocatalogue » et le plugin « QSphere » seraient 
-    opérationnels sous réserve de quelques modifications « mineures ».</h2>
+> <h2>Au final, les deux outils « XLS du Géocatalogue » et le plugin « QSphere » seraient opérationnels
+> sous réserve de quelques modifications « mineures ».</h2>

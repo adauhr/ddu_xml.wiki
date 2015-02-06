@@ -34,52 +34,50 @@ Trois solutions ont été testées :
 * l'éditeur sur le site INSPIRE disponible à l'adresse http://inspire-geoportal.ec.europa.eu/editor/ .
 
 
-Les trois solutions comportent des différences avec le modèle XML proposé (seul les éléments surlignés pourraient éventuellement poser problème) :
+Les trois solutions comportent des différences avec le modèle XML proposé (seul les éléments <h4>en gras</h4> pourraient éventuellement poser problème) :
 
 
 ###Le fichier XML généré par le fichier XLS du Géocatalogue.fr :
 
 Les éléments différents sont  :
-* la section « Partie responsable  comporte des champs supplémentaires comme l'adresse le code postal, le pays la ville. Si on ne les renseigne pas, le champ « country » apparaît dans le code XML et est fixé à « France » ; 
-* la section « hierarchyLevelName » est ajoutée et fixée à « Série de données » en plus de la section « hierarchyLevel » ;
-* la section « referenceSystemInfo » indique le bon système de projection mais ne rajoute pas le code EPSG associé : « RGF 93 / CC48 » à la place de « RGF 93 / CC48 EPSG(3948) ». Cet élément est fixé dans le fichier XLS ;
-* la section « referenceSystemInfo » relatif au système de référence temporel est ajoutée ;
-* la section « point de contact » pour les données fixe le rôle à « propriétaire » (seul choix autorisé « diffuseur » donc pas de possibilités pour le fixer à « point de contact » ;
-* la section relative aux mots clés libres ne permet pas d'associer des thésaurus ;
-* la catégorie thématique correspondant à « Cadastre / Aménagement » est étiquetée « utilisation des sols »mais est bien traduite dans le fichier XML d'export ;
-* la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
-* la section « CI_OnlineRessource » corporte des champs supplémentaires d'information comme « le protocole, une description, ... » ;
-*
 
-> la section « specification » ne comporte pas le contenu de la cellule saisie dans le fichier XLS .
+ - la section « Partie responsable  comporte des champs supplémentaires comme l'adresse le code postal, le pays la ville. Si on ne les renseigne pas, le champ « country » apparaît dans le code XML et est fixé à « France » ; 
+ - la section « hierarchyLevelName » est ajoutée et fixée à « Série de données » en plus de la section « hierarchyLevel » ;
+ - la section « referenceSystemInfo » indique le bon système de projection mais ne rajoute pas le code EPSG associé : « RGF 93 / CC48 » à la place de « RGF 93 / CC48 EPSG(3948) ». Cet élément est fixé dans le fichier XLS ;
+ - la section « referenceSystemInfo » relatif au système de référence temporel est ajoutée ;
+ - la section « point de contact » pour les données fixe le rôle à « propriétaire » (seul choix autorisé « diffuseur » donc pas de possibilités pour le fixer à « point de contact » ;
+ - la section relative aux mots clés libres ne permet pas d'associer des thésaurus ;
+ - la catégorie thématique correspondant à « Cadastre / Aménagement » est étiquetée « utilisation des sols »mais est bien traduite dans le fichier XML d'export ;
+ - la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
+ - la section « CI_OnlineRessource » corporte des champs supplémentaires d'information comme « le protocole, une description, ... » ;
+ - > <h4>la section « specification » ne comporte pas le contenu de la cellule saisie dans le fichier XLS.</h4>
 
 
 
 
 ###Le fichier XML généré par le plugin Qsphère
 
-Les éléments différents sont  :
-* la section « Partie responsable  comporte des champs supplémentaires comme l'adresse le code postal, le pays la ville. Si on ne les renseigne pas, les  champs  apparaissent dans le code XML et sont fixés à une chaine vide sauf le code postal (« 00000 ») et le pays (« France ») ; 
-* la section « referenceSystemInfo » ne suit pas la recommandation nationale pour son identification ;
-* 
->la section « date » ne permet pas de saisir une seule date, en l'occurence la date de révision. Le « plugin » oblige de saisir plusieurs dates (création, publication, révision) ;
+Les éléments différents sont :
 
-* la section « MD_SecurityConstraints » n'est pas ajoutée comme dans le guide inspire ;
-* la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
-* 
-
->la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » 
+ - la section « Partie responsable  comporte des champs supplémentaires comme l'adresse le code postal, le pays la ville. Si on ne les renseigne pas, les  champs  apparaissent dans le code XML et sont fixés à une chaine vide sauf le code postal (« 00000 ») et le pays (« France ») ;
+ - la section « referenceSystemInfo » ne suit pas la recommandation nationale pour son identification ;
+ - > <h4>la section « date » ne permet pas de saisir une seule date, en l'occurence la date de révision. Le « plugin » oblige de saisir plusieurs dates (création, publication, révision) ; </h4>
+ - la section « MD_SecurityConstraints » n'est pas ajoutée comme dans le guide inspire ;
+ - la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
+ - > <h4>la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » </h4>
+ 
 
 
 
 ###L'éditeur INSPIRE 
 
 Les éléments de différence sont  :
-* la section « referenceSystemInfo » n'est pas décrite dans le fichier XML car il n'existe pas de moyen de le saisir dans l'interface web ;
-* dans la section « date », la date de création est rajoutée à la date de révision et est fixée par défaut à la date de saisie de la fiche ;
-* dans la section « distributionFormat », il n'existe pas de possibilité de saisir le nom du format et sa version ;
-* la section « MD_SecurityConstraints » n'est pas ajoutée  comme dans le guide inspire.
+
+ - > <h4>la section « referenceSystemInfo » n'est pas décrite dans le fichier XML car il n'existe pas de moyen de le saisir dans l'interface web ;</h4>
+ - dans la section « date », la date de création est rajoutée à la date de révision et est fixée par défaut à la date de saisie de la fiche ;
+ - > <h4>dans la section « distributionFormat », il n'existe pas de possibilité de saisir le nom du format et sa version ;<h4>
+ - la section « MD_SecurityConstraints » n'est pas ajoutée  comme dans le guide inspire.
 
 
 
-Au final, les deux outils « XLS du Géocatalogue » et le plugin « QSphere » seraient opérationnels sous réserve de quelques modifications « mineures ».
+<h2>Au final, les deux outils « XLS du Géocatalogue » et le plugin « QSphere » seraient opérationnels sous réserve de quelques modifications « mineures ».</h2>

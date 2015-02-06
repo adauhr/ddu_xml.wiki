@@ -34,7 +34,7 @@ Trois solutions ont été testées :
 * l'éditeur sur le site INSPIRE disponible à l'adresse http://inspire-geoportal.ec.europa.eu/editor/ .
 
 
-Les trois solutions comportent des différences avec le modèle XML proposé (seul les éléments <h4>en gras</h4> pourraient éventuellement poser problème) :
+Les trois solutions comportent des différences avec le modèle XML proposé (seul les éléments **en gras** pourraient éventuellement poser problème) :
 
 
 ###Le fichier XML généré par le fichier XLS du Géocatalogue.fr :

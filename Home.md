@@ -61,10 +61,10 @@ Les éléments différents sont :
 
  - la section « Partie responsable  comporte des champs supplémentaires comme l'adresse le code postal, le pays la ville. Si on ne les renseigne pas, les  champs  apparaissent dans le code XML et sont fixés à une chaine vide sauf le code postal (« 00000 ») et le pays (« France ») ;
  - la section « referenceSystemInfo » ne suit pas la recommandation nationale pour son identification ;
- - > <h4>la section « date » ne permet pas de saisir une seule date, en l'occurence la date de révision. Le « plugin » oblige de saisir plusieurs dates (création, publication, révision) ; </h4>
+ - <h4>la section « date » ne permet pas de saisir une seule date, en l'occurence la date de révision. Le « plugin » oblige de saisir plusieurs dates (création, publication, révision) ; </h4>
  - la section « MD_SecurityConstraints » n'est pas ajoutée comme dans le guide inspire ;
  - la section « distributionFormat » ne suit pas le guide de recommandation des métadonnées INSPIRE qui indique pour le format d'ESRI « SHP » et pas « ESRI Shapefile » ;
- - > <h4>la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » </h4>
+ - <h4>la section « CI_OnlineRessource » corporte un champ supplémentaire d'information comme «la description. Un problème apparaît lié à l'encodage du caractère « : » dans le fichier XML « http%3A//... » </h4>
  
 
 
@@ -73,9 +73,9 @@ Les éléments différents sont :
 
 Les éléments de différence sont  :
 
- - > <h4>la section « referenceSystemInfo » n'est pas décrite dans le fichier XML car il n'existe pas de moyen de le saisir dans l'interface web ;</h4>
+ - <h4>la section « referenceSystemInfo » n'est pas décrite dans le fichier XML car il n'existe pas de moyen de le saisir dans l'interface web ;</h4>
  - dans la section « date », la date de création est rajoutée à la date de révision et est fixée par défaut à la date de saisie de la fiche ;
- - > <h4>dans la section « distributionFormat », il n'existe pas de possibilité de saisir le nom du format et sa version ;<h4>
+ - <h4>dans la section « distributionFormat », il n'existe pas de possibilité de saisir le nom du format et sa version ;<h4>
  - la section « MD_SecurityConstraints » n'est pas ajoutée  comme dans le guide inspire.
 
 
